@@ -38,16 +38,6 @@ export default function RegistrationFormSection() {
             लिंकवरून आपली नोंदणी पूर्ण करा.
           </p>
 
-          {/* Deadline Highlight Card */}
-          <div className="mb-7 rounded-2xl border border-[#8b2e16]/30 border-l-4 border-l-[#8b2e16] bg-[#fff9f2] p-4 shadow-sm">
-            <span className="block text-xs font-medium text-[#8b2e16]/80">
-              महत्त्वाची सूचना
-            </span>
-            <strong className="mt-0.5 block text-base font-bold text-[#8b2e16] sm:text-lg">
-              नामांकनाची अंतिम तारीख : २३ डिसेंबर २०२६
-            </strong>
-          </div>
-
           {/* Quick Trust Points */}
           <div className="space-y-3 text-sm text-[#1f4f32]">
             <div className="flex items-center gap-3">
@@ -61,12 +51,6 @@ export default function RegistrationFormSection() {
                 ✓
               </span>
               <span>पुरस्कार नामांकन व कार्यक्रम सहभागासाठी एकच लिंक</span>
-            </div>
-            <div className="flex items-center gap-3">
-              <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#133a22] text-xs font-bold text-[#f4e2a1]">
-                ✓
-              </span>
-              <span>शनिवार, २६ डिसेंबर २०२६ | पाषाण रोड, पुणे</span>
             </div>
           </div>
         </div>

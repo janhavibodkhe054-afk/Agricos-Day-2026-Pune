@@ -50,40 +50,14 @@ export default function AboutEventSection() {
         className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-[#d4af37]/10 blur-3xl"
         aria-hidden="true"
       />
+      <div
+        className="pointer-events-none absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-[#133a22]/5 blur-3xl"
+        aria-hidden="true"
+      />
 
-      <div className="relative z-10 mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
-        {/* Left Side: Historical Photo Frame */}
-        <div className="lg:col-span-5">
-          <div className="relative mx-auto max-w-md lg:max-w-none">
-            {/* Decorative Gold Offset Border */}
-            <div
-              className="absolute -bottom-3 -right-3 h-full w-full rounded-2xl border-2 border-[#d4af37]/60 sm:-bottom-4 sm:-right-4"
-              aria-hidden="true"
-            />
-
-            <div className="relative overflow-hidden rounded-2xl border border-[#d4af37]/40 bg-[#faf6ee] p-2.5 shadow-[0_18px_40px_rgba(19,58,34,0.12)]">
-              {/* Replace src with your actual historical photo path/URL */}
-              <img
-                src="/img1.jpeg"
-                alt="डॉ. पंजाबराव देशमुख ऐतिहासिक छायाचित्र"
-                className="aspect-[4/5] w-full rounded-xl object-cover object-top"
-              />
-
-              {/* Subtle Bottom Caption */}
-              <div className="mt-3 rounded-xl bg-[#133a22] px-4 py-3 text-center text-[#faf6ee]">
-                <span className="block text-sm font-bold text-[#f4e2a1]">
-                  भारतरत्न डॉ. पंजाबराव देशमुख
-                </span>
-                <span className="mt-0.5 block text-xs text-[#e4ede6]">
-                  भारताचे पहिले कृषिमंत्री • जयंती: २७ डिसेंबर
-                </span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Right Side: Content & 4 Feature Cards */}
-        <div className="text-left lg:col-span-7">
+      <div className="relative z-10 mx-auto max-w-5xl">
+        {/* Centered Header & Content */}
+        <div className="mx-auto max-w-3xl text-center">
           <div className="mb-3 inline-block rounded-full border border-[#d4af37] bg-[#faf6ee] px-4 py-1 text-xs font-semibold tracking-wide text-[#9e7112] sm:text-sm">
             कार्यक्रमाविषयी
           </div>
@@ -95,7 +69,14 @@ export default function AboutEventSection() {
             </span>
           </h2>
 
-          <div className="mb-8 space-y-4 text-sm leading-7 text-[#4a554e] sm:text-[15.5px]">
+          {/* Decorative Golden Divider */}
+          <div className="mx-auto mb-6 flex w-40 items-center justify-center gap-3">
+            <span className="h-[1px] flex-1 bg-gradient-to-r from-transparent to-[#d4af37]" />
+            <span className="h-2 w-2 rotate-45 bg-[#d4af37]" />
+            <span className="h-[1px] flex-1 bg-gradient-to-l from-transparent to-[#d4af37]" />
+          </div>
+
+          <div className="mb-10 space-y-4 text-sm leading-7 text-[#4a554e] sm:text-[15.5px]">
             <p>
               भारताचे पहिले कृषिमंत्री{" "}
               <strong className="font-semibold text-[#133a22]">
@@ -105,11 +86,7 @@ export default function AboutEventSection() {
               उन्नतीसाठी मोलाचे योगदान दिले.
             </p>
             <p>
-              त्यांच्या{" "}
-              <strong className="font-semibold text-[#133a22]">
-                २७ डिसेंबर
-              </strong>{" "}
-              रोजी असणाऱ्या जयंतीनिमित्त{" "}
+              त्यांच्या जयंतीनिमित्त{" "}
               <strong className="font-semibold text-[#133a22]">
                 महाराष्ट्र अ‍ॅग्रोबिझनेस असोसिएशन
               </strong>{" "}
@@ -129,28 +106,26 @@ export default function AboutEventSection() {
               सोहळ्यामागील संकल्पना आहे.
             </p>
           </div>
+        </div>
 
-          {/* 4 Highlight Cards */}
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            {highlights.map((item, index) => (
-              <div
-                key={index}
-                className="group flex items-start gap-3.5 rounded-xl border border-[#d4af37]/40 bg-[#faf6ee] p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#d4af37] hover:shadow-[0_10px_24px_rgba(19,58,34,0.08)]"
-              >
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#133a22] text-[#f4e2a1] shadow-sm transition-colors duration-200 group-hover:bg-[#b88a1e] group-hover:text-white">
-                  {item.icon}
-                </div>
-                <div>
-                  <h3 className="text-sm font-bold text-[#133a22] sm:text-[15px]">
-                    {item.title}
-                  </h3>
-                  <p className="mt-0.5 text-xs leading-relaxed text-[#5c6860] sm:text-[13.5px]">
-                    {item.desc}
-                  </p>
-                </div>
+        {/* 4 Highlight Cards */}
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {highlights.map((item, index) => (
+            <div
+              key={index}
+              className="group flex flex-col items-start rounded-xl border border-[#d4af37]/40 bg-[#faf6ee] p-5 text-left transition-all duration-200 hover:-translate-y-0.5 hover:border-[#d4af37] hover:shadow-[0_10px_24px_rgba(19,58,34,0.08)] sm:items-center sm:text-center"
+            >
+              <div className="mb-3 flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-[#133a22] text-[#f4e2a1] shadow-sm transition-colors duration-200 group-hover:bg-[#b88a1e] group-hover:text-white">
+                {item.icon}
               </div>
-            ))}
-          </div>
+              <h3 className="text-sm font-bold text-[#133a22] sm:text-[15px]">
+                {item.title}
+              </h3>
+              <p className="mt-1 text-xs leading-relaxed text-[#5c6860] sm:text-[13.5px]">
+                {item.desc}
+              </p>
+            </div>
+          ))}
         </div>
       </div>
     </section>

@@ -14,7 +14,7 @@ function App() {
       <AboutEventSection/>
       <AgroIdolAwardsSection/>
       <ChiefGuestSection/>
-      <EventDetailsSection/>
+      {/* <EventDetailsSection/> */}
       <RegistrationFormSection/>
       <Footer/>
       {/* Pudhche sections ithe add karu shakta */}

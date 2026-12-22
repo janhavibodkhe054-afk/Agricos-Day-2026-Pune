@@ -92,7 +92,6 @@ export default function AgroIdolAwardsSection() {
               {/* Outer Decorative Ring */}
               <div className="absolute inset-3 rounded-full border border-dashed border-[#f4e2a1]/40" />
 
-              {/* Replace this SVG with <img src="/images/agro-idol-trophy.png" alt="अ‍ॅग्रो आयडॉल पुरस्कार ट्रॉफी" className="h-full w-full object-contain drop-shadow-2xl" /> if you have a real trophy photo */}
               <svg
                 className="relative z-10 h-32 w-32 text-[#f4e2a1] drop-shadow-[0_10px_20px_rgba(212,175,55,0.45)] sm:h-36 sm:w-36"
                 viewBox="0 0 64 64"
@@ -184,12 +183,8 @@ export default function AgroIdolAwardsSection() {
 
         {/* Bottom CTA Box */}
         <div className="rounded-2xl border border-[#d4af37]/50 bg-[#0d2817]/90 px-6 py-8 text-center shadow-[0_18px_40px_rgba(0,0,0,0.28)] sm:px-10">
-          <p className="mb-2 text-base font-semibold text-[#faf6ee] sm:text-xl">
+          <p className="mb-6 text-base font-semibold text-[#faf6ee] sm:text-xl">
             तुमच्या कृषी क्षेत्रातील योगदानाला मिळू द्या सन्मानाची नवी ओळख!
-          </p>
-
-          <p className="mb-6 inline-block rounded-full border border-[#d4af37]/40 bg-[#8b2e16]/85 px-4 py-1 text-xs font-semibold text-[#ffe8d6] sm:text-sm">
-            नामांकनाची अंतिम तारीख : २३ डिसेंबर २०२६
           </p>
 
           <div>
